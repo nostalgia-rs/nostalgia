@@ -1623,7 +1623,7 @@ dependencies = [
 
 [[package]]
 name = "nostalgia"
-version = "1.261124.1"
+version = "1.261129.2"
 dependencies = [
  "anyhow",
  "cargo-llvm-cov",
