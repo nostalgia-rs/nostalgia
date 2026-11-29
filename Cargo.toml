@@ -1,7 +1,7 @@
 [package]
 name = "nostalgia"
 description = "Bring a bit of nostalgia to your day"
-version = "1.261129.2" # Major.YYMMDD.Patch
+version = "1.261129.3" # Major.YYMMDD.Patch
 edition = "2024"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/nostalgia-rs/nostalgia"

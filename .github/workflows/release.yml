@@ -157,6 +157,9 @@ jobs:
       - name: Install dependencies
         run: |
           ${{ matrix.packages_install }}
+      - name: Configure cargo-xwin compiler
+        if: ${{ contains(matrix.targets, 'aarch64-pc-windows-msvc') || contains(matrix.targets, 'x86_64-pc-windows-msvc') }}
+        run: echo "XWIN_CROSS_COMPILER=clang" >> "$GITHUB_ENV"
       - name: Build artifacts
         run: |
           # Actually do builds and make zips and whatnot
